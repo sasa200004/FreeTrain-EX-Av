@@ -1,0 +1,16 @@
+/artifacts/
+/installer/package/
+/installer/payload-staging/
+/installer/*.sed
+/src/**/bin/
+/src/**/obj/
+/src/**/*.suo
+*.user
+*.pdb
+*.log
+errorreport_*.log
+errordata_*.ftgt
+FreeTrain.exe.mru.dat
+FreeTrain.exe.options
+FreeTrain.exe.options.xml
+main_window_state.xml
